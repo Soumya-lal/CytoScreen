@@ -53,5 +53,10 @@ CytoScreen/
 - Console/report outputs covering ROC-AUC, Confusion Matrices, and Precision / Recall / F1-score for both Benign (0) and Malignant (1) classes.
 - A clear side-by-side comparison showing trade-offs between sensitivity (catching malignant cases) and specificity/precision (reducing false alarms), plus ranked feature signals for discussion.
 
+
+## Live Link
+
+https://cytoscreen-fzh2urmsxnjq7efpwipfgu.streamlit.app/
+
 ## Disclaimer
 This is an academic and research-oriented project created for educational demonstration, coursework, and methodological experimentation. It is not a medical device, clinical diagnostic system, or substitute for professional medical advice, pathology review, or regulated healthcare decision-making.
