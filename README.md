@@ -45,6 +45,8 @@ CytoScreen/
 ├── LICENSE
 ├── README.md
 ├── requirements.txt
+├── app.py
+├── notebooks/cytoscreen_eda_and_modeling.ipynb
 └── train.py
 ```
 
