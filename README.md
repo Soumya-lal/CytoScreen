@@ -18,17 +18,16 @@ To align metrics with clinical triage intuition, target labels are mapped so `1`
 
 ## Key Modules
 
-- `train.py` — End-to-end training and evaluation script (stratified split, `Pipeline` scaling, model comparison, classification reports, confusion matrices, and ROC-AUC).
 - `requirements.txt` — Pinned/minimum Python dependencies for reproducible execution.
 - `README.md` — Project overview, architecture notes, setup instructions, and academic disclaimer.
-- *(Optional)* `notebooks/` — Exploratory data analysis (EDA) and visualization notebook (class balance, feature correlation heatmap, and feature importance charts).
+- `notebooks/` — Exploratory data analysis (EDA), visualization notebook and ML Training.
 
 ## Technology Stack
 
 - **Language:** Python 3.x
 - **Data & Numerical Computing:** `numpy`, `pandas`
 - **Machine Learning:** `scikit-learn` (`Pipeline`, `StandardScaler`, `LogisticRegression`, `RandomForestClassifier`, metrics)
-- **Visualization (optional/reporting):** `matplotlib`, `seaborn`
+- **Visualization:** `matplotlib`, `seaborn`
 - **Version Control:** Git & GitHub
 
 ## Data Sources
